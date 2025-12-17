@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Kawah Putih",
+    "location": "Bandung, Jawa Barat",
+    "description": "Kawah Putih merupakan danau kawah vulkanik dengan air berwarna putih kehijauan yang sangat eksotis. Tempat ini menjadi salah satu destinasi wisata alam favorit di Bandung.",
+    "image": "https://images.unsplash.com/photo-1589187155479-2e6a3d8a8c10"
+  },
+  {
+    "id": 2,
+    "name": "Pantai Pangandaran",
+    "location": "Pangandaran, Jawa Barat",
+    "description": "Pantai Pangandaran terkenal dengan pasir hitam dan putihnya serta pemandangan matahari terbit dan terbenam yang memukau.",
+    "image": "https://images.unsplash.com/photo-1596627116790-af6f50d2b01b"
+  },
+  {
+    "id": 3,
+    "name": "Tebing Keraton",
+    "location": "Bandung, Jawa Barat",
+    "description": "Tebing Keraton menawarkan panorama hutan pinus dan lautan kabut yang indah, sangat populer untuk menikmati matahari terbit.",
+    "image": "https://images.unsplash.com/photo-1549880338-65ddcdfd017b"
+  },
+  {
+    "id": 4,
+    "name": "Raja Ampat",
+    "location": "Papua Barat",
+    "description": "Raja Ampat merupakan surga bawah laut dunia dengan keindahan terumbu karang dan biota laut yang sangat beragam.",
+    "image": "https://images.unsplash.com/photo-1587502537745-84bb1e36a5a6"
+  },
+  {
+    "id": 5,
+    "name": "Gunung Bromo",
+    "location": "Jawa Timur",
+    "description": "Gunung Bromo terkenal dengan pemandangan sunrise yang spektakuler serta lautan pasir yang luas.",
+    "image": "https://images.unsplash.com/photo-1546484959-f7ecf6f1b87d"
+  },
+  {
+    "id": 6,
+    "name": "Wakatobi",
+    "location": "Sulawesi Tenggara",
+    "description": "Wakatobi adalah destinasi wisata bahari dengan keindahan bawah laut kelas dunia.",
+    "image": "https://images.unsplash.com/photo-1604354201229-3f2b50e9d3e5"
+  },
+  {
+    "id": 7,
+    "name": "Kawah Ijen",
+    "location": "Banyuwangi, Jawa Timur",
+    "description": "Kawah Ijen terkenal dengan fenomena api biru dan danau asam terbesar di dunia.",
+    "image": "https://images.unsplash.com/photo-1583417267826-aebc4d1542e6"
+  },
+  {
+    "id": 8,
+    "name": "Pink Beach",
+    "location": "Pulau Komodo, NTT",
+    "description": "Pantai Pink memiliki pasir berwarna merah muda yang sangat langka dan unik.",
+    "image": "https://images.unsplash.com/photo-1600488994245-3f74d2c4aa1b"
+  },
+  {
+    "id": 9,
+    "name": "Kelingking Beach",
+    "location": "Nusa Penida, Bali",
+    "description": "Kelingking Beach terkenal dengan tebingnya yang menyerupai dinosaurus dan panorama laut biru yang menawan.",
+    "image": "https://images.unsplash.com/photo-1589308078054-832f7c7e5a7e"
+  },
+  {
+    "id": 10,
+    "name": "Taman Nasional Baluran",
+    "location": "Banyuwangi, Jawa Timur",
+    "description": "Baluran dikenal sebagai Afrika van Java dengan savana luas dan satwa liar.",
+    "image": "https://images.unsplash.com/photo-1596627117516-58c2c299c1dc"
+  },
+  {
+    "id": 11,
+    "name": "Geopark Ciletuh",
+    "location": "Sukabumi, Jawa Barat",
+    "description": "Geopark Ciletuh menawarkan keindahan geologi, pantai, dan air terjun.",
+    "image": "https://images.unsplash.com/photo-1586870379987-4f42c0f9d3cc"
+  },
+  {
+    "id": 12,
+    "name": "Pulo Cinta",
+    "location": "Gorontalo",
+    "description": "Pulo Cinta dikenal sebagai Maldives-nya Indonesia dengan resort terapung berbentuk hati.",
+    "image": "https://images.unsplash.com/photo-1600488994232-6f2b3b9d1a1e"
+  },
+  {
+    "id": 13,
+    "name": "Goa Jomblang",
+    "location": "Yogyakarta",
+    "description": "Goa Jomblang menawarkan cahaya surga yang masuk melalui lubang goa vertikal.",
+    "image": "https://images.unsplash.com/photo-1594717312285-98db4c34b92a"
+  },
+  {
+    "id": 14,
+    "name": "Air Terjun Leke-Leke",
+    "location": "Bali",
+    "description": "Air Terjun Leke-Leke memiliki suasana alami dan air jernih di tengah hutan.",
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0"
+  },
+  {
+    "id": 15,
+    "name": "Sirkuit Mandalika",
+    "location": "Lombok, NTB",
+    "description": "Sirkuit Mandalika adalah sirkuit balap internasional dengan pemandangan pantai yang indah.",
+    "image": "https://images.unsplash.com/photo-1632301935753-7c5b1e0f13d8"
+  }
+]
